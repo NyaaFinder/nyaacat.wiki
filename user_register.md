@@ -23,7 +23,7 @@ post
 ```json
 {
     is_success: true,
-    pet_id: 1
+    token: 'xxxxxxxxx'
 }
 ```
 
