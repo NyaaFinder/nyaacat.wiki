@@ -20,3 +20,6 @@
 
 根据id查询用户
 [/user](get_user)
+
+上传宠物蓝牙信息
+[/bluetooth](bluetooth)
