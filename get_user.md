@@ -22,8 +22,8 @@ get
 ```json
 {
     is_success: true,
-    pet_name: '小黑',
-    pet_type: 'xxxxx',
+    pet_name: '小黑',   
+    pet_type: 'xxxxx', //宠物类型
     bluetooth: 'xxxxxxxxxxxxxxxxxx' //宠物佩戴的蓝牙设备标识
 }
 
