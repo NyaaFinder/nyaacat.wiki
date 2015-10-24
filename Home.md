@@ -23,3 +23,6 @@
 
 上传宠物蓝牙信息
 [/bluetooth](bluetooth)
+
+获取宠物定位信息
+[/bluetooth](get_bluetooth)
