@@ -9,3 +9,14 @@
   "timestamp":1445673908 // 时间戳，精确到秒
 }
 ```
+
+## 用户相关接口
+
+注册:
+[/user/register](user_register)
+
+登陆:
+[/user/login](user_login)
+
+根据id查询用户
+[/user](get_user)
