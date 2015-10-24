@@ -1,34 +1,35 @@
 ### 请求地址
-  /user/login
+/user/login
 
-  ### 请求方法
-  post
+### 请求方法
+post
 
 ### 请求参数
-  |参数|必要|数据类型|描述|
-  |---|---|---|---|
-  |pet_name|true|string|宠物账号名|
-  |password|true|string|密码|
 
-  ### 描述
-  登陆接口
+|参数|必要|数据类型|描述|
+|---|---|---|---|
+|pet_name|true|string|宠物账号名|
+|password|true|string|密码|
 
-  ### 返回结果
+### 描述
+登陆接口
 
-  正常返回结果:
+### 返回结果
 
-  ```json
-  {
-      is_success: true,
-      token: 'xxxxxxxxxxxxxxx'
-  }
-  ```
+正常返回结果:
 
-  错误返回结果:
+```json
+{
+    is_success: true,
+    token: 'xxxxxxxxxxxxxxx'
+}
+```
 
-  ```json
-  {
-      error_code: 500,
-      message: xxx
-  }
-  ```
+错误返回结果:
+
+```json
+{
+    error_code: 500,
+    message: xxx
+}
+```
