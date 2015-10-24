@@ -9,7 +9,7 @@ get
 |参数|必要|数据类型|描述|
 |---|---|---|---|
 |token|false|string|
-|pet_id|true|id|宠物id|
+|pet_id|true|int|宠物id|
 
 
 ### 描述
