@@ -33,6 +33,6 @@ put
 {
    { is_success: true,
      position: { } 
-    }
+   }
 }
 ```
