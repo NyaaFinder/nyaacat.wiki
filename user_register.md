@@ -31,7 +31,7 @@ post
 
 ```json
 {
-    error_code: 500,
+    is_success: false,
     message: xxx
 }
 ```
